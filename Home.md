@@ -1,1 +1,1 @@
- # COMING SOON
+AngularJS app based on controller
